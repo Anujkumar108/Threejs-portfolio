@@ -45,7 +45,7 @@ Node.js
 npm (Node Package Manager)
 Cloning the Repository
 
-[git clone https://github.com/Anujkumar108/threejscc-portfolio.git
+[git clone [(https://github.com/Anujkumar108/Threejs-portfolio.git)
 ](https://github.com/Anujkumar108/Threejs-portfolio.git)
 cd Threejs-portfolio
 Installation
