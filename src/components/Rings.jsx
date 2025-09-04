@@ -3,6 +3,9 @@ import { Center, useTexture } from '@react-three/drei';
 import gsap from 'gsap';
 import { useCallback, useRef } from 'react';
 
+// Preload texture to prevent loading during render
+useTexture.preload('textures/rings.png');
+
 const Rings = ({ position }) => {
     const refList = useRef([]);
     const getRef = useCallback((mesh) => {

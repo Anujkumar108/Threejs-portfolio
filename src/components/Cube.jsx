@@ -7,6 +7,9 @@ import { useGSAP } from '@gsap/react';
 import { useRef, useState } from 'react';
 import { Float, useGLTF, useTexture } from '@react-three/drei';
 
+// Preload texture to prevent loading during render
+useTexture.preload('textures/cube.png');
+
 const Cube = ({ ...props }) => {
     const { nodes } = useGLTF('models/cube.glb');
 

@@ -3,6 +3,9 @@ import { useRef } from 'react';
 import { useGSAP } from '@gsap/react';
 import gsap from 'gsap';
 
+// Preload GLTF model to prevent loading during render
+useGLTF.preload('https://vazxmixjsiawhamofees.supabase.co/storage/v1/object/public/models/target-stand/model.gltf');
+
 const Target = (props) => {
     const targetRef = useRef();
     const { scene } = useGLTF(
